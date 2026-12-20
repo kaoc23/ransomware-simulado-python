@@ -1,0 +1,6 @@
+# ransomware-simulado-python
+
+ransomware_sim/chave_lab.key
+ransomware_sim/sandbox_arquivos/
+__pycache__/
+*.pyc
